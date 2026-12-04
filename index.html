@@ -263,7 +263,7 @@
       transform: translate3d(0, 0, 0) scale(1);
     }
 
-    /* Animasi Masuk & Keluar Modal (Lightbox, Tautan Tamu, Playlist) */
+    /* Animasi Masuk & Keluar Modal (Lightbox & Tautan Tamu) */
     .animated-modal {
       opacity: 0;
       transition: opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1);
@@ -310,10 +310,9 @@
   <div id="toast-container" aria-live="polite" class="fixed top-4 left-1/2 -translate-x-1/2 z-[80] flex flex-col items-center gap-2 w-[92%] max-w-sm pointer-events-none"></div>
 
   <!-- ===================================================================== -->
-  <!-- PEMUTAR AUDIO & KONTROL MELAYANG POJOK KANAN ATAS                     -->
+  <!-- PEMUTAR AUDIO (1 LAGU UTAMA: music.mp3) & KONTROL MELAYANG            -->
   <!-- ===================================================================== -->
-  <audio id="bg-audio-player" preload="auto"></audio>
-  <input id="local-audio-loader" type="file" accept="audio/*" multiple class="hidden" />
+  <audio id="bg-audio-player" src="music.mp3" loop preload="auto"></audio>
 
   <div id="floating-top-controls" class="fixed top-4 right-4 z-40 opacity-0 -translate-y-6 pointer-events-none transition-all duration-700 ease-out flex items-center gap-1.5 sm:gap-2">
     <!-- Tombol Scroll Otomatis -->
@@ -344,46 +343,20 @@
       </svg>
     </button>
 
-    <!-- Kontrol Musik Latar -->
-    <div class="flex items-center bg-ivory/90 backdrop-blur-md border border-champagne/35 rounded-full shadow-md p-1">
-      <button
-        id="music-toggle-btn"
-        type="button"
-        aria-label="Putar atau Jeda Musik Latar"
-        class="group flex items-center gap-2 text-cocoa px-2.5 py-1.5 rounded-full hover:bg-champagne-soft transition-all duration-300 cursor-pointer"
-      >
-        <span id="music-bars" class="flex items-end gap-0.5 h-4 w-4 justify-center">
-          <span class="w-0.5 bg-dusty rounded-full animate-bar-1"></span>
-          <span class="w-0.5 bg-champagne rounded-full animate-bar-2"></span>
-          <span class="w-0.5 bg-slate rounded-full animate-bar-3"></span>
-        </span>
-        <span id="music-label" class="text-xs font-medium tracking-wide text-cocoa max-w-[78px] sm:max-w-[120px] truncate">Musik</span>
-      </button>
-
-      <button
-        id="music-next-btn"
-        type="button"
-        title="Lagu Berikutnya"
-        aria-label="Lagu Berikutnya"
-        class="hidden p-1.5 text-taupe hover:text-dusty-dark rounded-full hover:bg-blush transition cursor-pointer"
-      >
-        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M5 4l10 8-10 8V4zm14 1v14" />
-        </svg>
-      </button>
-
-      <button
-        id="music-playlist-btn"
-        type="button"
-        title="Daftar & Pilih Lagu"
-        aria-label="Daftar & Pilih Lagu"
-        class="p-1.5 text-taupe hover:text-dusty-dark rounded-full hover:bg-blush transition cursor-pointer"
-      >
-        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z" />
-        </svg>
-      </button>
-    </div>
+    <!-- Kontrol Musik Latar (1 Lagu Loop) -->
+    <button
+      id="music-toggle-btn"
+      type="button"
+      aria-label="Putar atau Jeda Musik Latar"
+      class="group flex items-center gap-2 bg-ivory/90 backdrop-blur-md border border-champagne/35 text-cocoa px-3 py-2 rounded-full shadow-md hover:bg-champagne-soft transition-all duration-300 cursor-pointer"
+    >
+      <span id="music-bars" class="flex items-end gap-0.5 h-4 w-4 justify-center opacity-40 transition-opacity">
+        <span class="w-0.5 bg-dusty rounded-full animate-bar-1"></span>
+        <span class="w-0.5 bg-champagne rounded-full animate-bar-2"></span>
+        <span class="w-0.5 bg-slate rounded-full animate-bar-3"></span>
+      </span>
+      <span id="music-label" class="text-[11px] sm:text-xs font-medium tracking-wide text-cocoa">Musik</span>
+    </button>
   </div>
 
   <!-- ===================================================================== -->
@@ -2306,37 +2279,6 @@
   </div>
 
   <!-- ===================================================================== -->
-  <!-- MODAL PLAYLIST MUSIK LATAR                                            -->
-  <!-- ===================================================================== -->
-  <div id="playlist-modal" class="animated-modal fixed inset-0 z-[65] hidden bg-cocoa/70 backdrop-blur-sm items-center justify-center p-4">
-    <div class="animated-modal-card relative bg-ivory rounded-3xl max-w-md w-full p-6 shadow-2xl border border-champagne/40">
-      <div class="flex items-center justify-between mb-2">
-        <h4 class="font-serif text-2xl font-bold text-cocoa">Musik Latar Pilihan</h4>
-        <button id="close-playlist-modal-btn" type="button" class="text-taupe hover:text-cocoa p-1.5 rounded-full cursor-pointer">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-      <p class="text-xs text-taupe mb-4">
-        Simpan file lagu Anda dengan nama <span class="font-semibold text-cocoa">music.mp3</span> (atau <span class="font-semibold text-cocoa">001.mp3 – 003.mp3</span>) di dalam folder yang sama dengan file undangan dan foto.
-      </p>
-
-      <div id="playlist-items-container" class="space-y-2 max-h-60 overflow-y-auto pr-1 mb-4"></div>
-
-      <button
-        type="button"
-        class="trigger-audio-loader w-full inline-flex items-center justify-center gap-2 bg-blush hover:bg-blush-deep text-dusty-dark border border-dusty/35 text-xs font-semibold py-3 px-4 rounded-xl transition cursor-pointer"
-      >
-        <svg class="w-4 h-4 text-champagne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
-        </svg>
-        <span>Pilih File Musik dari HP / Perangkat</span>
-      </button>
-    </div>
-  </div>
-
-  <!-- ===================================================================== -->
   <!-- SCRIPT INTERAKTIF UNDANGAN PERNIKAHAN                                 -->
   <!-- ===================================================================== -->
   <script>
@@ -2384,7 +2326,7 @@
       }
 
       function isAnyModalOpen() {
-        var modals = ['gallery-lightbox', 'guest-link-modal', 'playlist-modal'];
+        var modals = ['gallery-lightbox', 'guest-link-modal'];
         return modals.some(function (id) {
           var el = document.getElementById(id);
           return el && !el.classList.contains('hidden');
@@ -2462,48 +2404,31 @@
       }
 
       // -------------------------------------------------------------------
-      // 3. PEMUTAR MUSIK LATAR & PLAYLIST
+      // 3. PEMUTAR MUSIK LATAR (1 LAGU UTAMA: music.mp3 — LOOP OTOMATIS)
       // -------------------------------------------------------------------
       var audioPlayer = document.getElementById('bg-audio-player');
       var musicToggleBtn = document.getElementById('music-toggle-btn');
-      var musicNextBtn = document.getElementById('music-next-btn');
-      var musicPlaylistBtn = document.getElementById('music-playlist-btn');
       var musicLabel = document.getElementById('music-label');
       var musicBars = document.getElementById('music-bars');
-      var playlistModal = document.getElementById('playlist-modal');
-      var closePlaylistModalBtn = document.getElementById('close-playlist-modal-btn');
-      var playlistItemsContainer = document.getElementById('playlist-items-container');
-      var localAudioLoader = document.getElementById('local-audio-loader');
-      var audioLoaderTriggers = document.querySelectorAll('.trigger-audio-loader');
-
-      var tracks = [
-        { title: 'Lagu Utama (music.mp3)', src: 'music.mp3' },
-        { title: 'Melodi Cinta I (001.mp3)', src: '001.mp3' },
-        { title: 'Melodi Cinta II (002.mp3)', src: '002.mp3' },
-        { title: 'Melodi Cinta III (003.mp3)', src: '003.mp3' }
-      ];
-      var currentTrackIndex = 0;
+      var SINGLE_MUSIC_SRC = 'music.mp3';
       var isMusicPlaying = false;
 
       function updateMusicUI(playing) {
         isMusicPlaying = playing;
         if (musicLabel) {
-          musicLabel.textContent = playing ? tracks[currentTrackIndex].title.replace(/\s*\(.*\)/, '') : 'Musik';
+          musicLabel.textContent = playing ? 'Musik' : 'Jeda';
         }
         if (musicBars) {
           musicBars.style.opacity = playing ? '1' : '0.4';
         }
-        if (musicNextBtn) {
-          if (tracks.length > 1) musicNextBtn.classList.remove('hidden');
-        }
-        renderPlaylistItems();
       }
 
-      function playTrack(index, silentFail) {
-        if (!audioPlayer || tracks.length === 0) return;
-        currentTrackIndex = (index + tracks.length) % tracks.length;
-        audioPlayer.src = tracks[currentTrackIndex].src;
-        audioPlayer.loop = tracks.length === 1;
+      function playSingleMusic(silentFail) {
+        if (!audioPlayer) return;
+        if (!audioPlayer.getAttribute('src')) {
+          audioPlayer.src = SINGLE_MUSIC_SRC;
+        }
+        audioPlayer.loop = true;
 
         var playPromise = audioPlayer.play();
         if (playPromise && typeof playPromise.then === 'function') {
@@ -2514,46 +2439,10 @@
             .catch(function () {
               updateMusicUI(false);
               if (!silentFail) {
-                showToast('Ketuk tombol Musik atau pilih file audio dari perangkat.');
+                showToast('Pastikan file music.mp3 tersedia di folder undangan.');
               }
             });
         }
-      }
-
-      function renderPlaylistItems() {
-        if (!playlistItemsContainer) return;
-        playlistItemsContainer.innerHTML = '';
-        tracks.forEach(function (track, idx) {
-          var isCurrent = idx === currentTrackIndex && isMusicPlaying;
-          var btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className =
-            'w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl border text-left text-xs transition cursor-pointer ' +
-            (isCurrent
-              ? 'bg-blush-deep border-dusty/40 text-dusty-dark font-semibold'
-              : 'bg-blush/50 hover:bg-blush border-dusty/15 text-cocoa');
-
-          var titleSpan = document.createElement('span');
-          titleSpan.className = 'truncate pr-2';
-          titleSpan.textContent = (idx + 1) + '. ' + track.title;
-
-          var badgeSpan = document.createElement('span');
-          badgeSpan.className = 'text-[10px] shrink-0 ' + (isCurrent ? 'text-dusty-dark font-bold' : 'text-taupe');
-          badgeSpan.textContent = isCurrent ? 'Diputar' : 'Putar';
-
-          btn.appendChild(titleSpan);
-          btn.appendChild(badgeSpan);
-          btn.addEventListener('click', function () {
-            playTrack(idx, false);
-          });
-          playlistItemsContainer.appendChild(btn);
-        });
-      }
-
-      if (audioPlayer) {
-        audioPlayer.addEventListener('ended', function () {
-          playTrack(currentTrackIndex + 1, true);
-        });
       }
 
       if (musicToggleBtn && audioPlayer) {
@@ -2561,59 +2450,9 @@
           if (isMusicPlaying) {
             audioPlayer.pause();
             updateMusicUI(false);
-          } else if (audioPlayer.src) {
-            audioPlayer.play().then(function () {
-              updateMusicUI(true);
-            }).catch(function () {
-              playTrack(currentTrackIndex, false);
-            });
           } else {
-            playTrack(0, false);
+            playSingleMusic(false);
           }
-        });
-      }
-
-      if (musicNextBtn) {
-        musicNextBtn.addEventListener('click', function () {
-          playTrack(currentTrackIndex + 1, false);
-        });
-      }
-
-      if (musicPlaylistBtn && playlistModal) {
-        musicPlaylistBtn.addEventListener('click', function () {
-          renderPlaylistItems();
-          openAnimatedModal(playlistModal);
-        });
-      }
-
-      if (closePlaylistModalBtn && playlistModal) {
-        closePlaylistModalBtn.addEventListener('click', function () {
-          closeAnimatedModal(playlistModal);
-        });
-        playlistModal.addEventListener('click', function (e) {
-          if (e.target === playlistModal) closeAnimatedModal(playlistModal);
-        });
-      }
-
-      if (localAudioLoader && audioLoaderTriggers.length > 0) {
-        audioLoaderTriggers.forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            localAudioLoader.click();
-          });
-        });
-
-        localAudioLoader.addEventListener('change', function (e) {
-          var files = Array.from(e.target.files || []);
-          if (files.length === 0) return;
-
-          tracks = files.map(function (f) {
-            return {
-              title: f.name.replace(/\.[^.]+$/, ''),
-              src: URL.createObjectURL(f)
-            };
-          });
-          playTrack(0, false);
-          showToast(files.length + ' lagu berhasil ditambahkan!');
         });
       }
 
@@ -2824,7 +2663,7 @@
 
         triggerInitialHeroAnimations();
         startPageAutoScroll(2400);
-        playTrack(0, true);
+        playSingleMusic(true);
       }
 
       if (scrollSwipeCue) {
