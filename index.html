@@ -458,16 +458,23 @@
   <main id="main-content" class="relative z-20 pb-10 main-stage-hidden transition-all duration-1000 ease-out">
 
     <!-- =================================================================== -->
-    <!-- 2. HERO HEADER (PEMBUKA UTAMA — ANIMASI MUNCUL BERTAHAP)            -->
+    <!-- 9. GALERI MOMEN BAHAGIA (10 FOTO ALBUM POTRET BERJALAN & SWIPE)      -->
     <!-- =================================================================== -->
-    <header id="hero-section" class="relative pt-14 pb-16 sm:pt-20 sm:pb-20 px-4 text-center overflow-hidden bg-gradient-to-b from-ivory via-blush to-blush">
-      <div class="max-w-3xl mx-auto">
-        <div data-hero-step="0" class="scroll-reveal reveal-from-up inline-flex items-center gap-2 bg-blush-deep/80 border border-dusty/25 text-dusty-dark text-xs font-medium px-4 py-1.5 rounded-full mb-5">
-          <span>Undangan Walimatul 'Ursy</span>
+    <section id="galeri" class="scroll-mt-8 py-8 sm:py-12 overflow-hidden">
+      <div class="scroll-reveal reveal-zoom-in text-center mb-6 px-4 max-w-4xl mx-auto">
+        <p class="text-xs uppercase tracking-[0.25em] text-dusty-dark font-semibold mb-1.5">
+          Captured Moments
+        </p>
+        <h3 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa mb-2">
+          Album Kenangan Kami
+        </h3>
+        <div class="flex items-center justify-center gap-3 mb-2.5">
+          <span class="h-px w-10 bg-champagne/45"></span>
+          <span class="w-1.5 h-1.5 rotate-45 bg-dusty"></span>
+          <span class="h-px w-10 bg-champagne/45"></span>
         </div>
-
-        <p data-hero-step="1" class="scroll-reveal reveal-from-up font-serif italic text-lg sm:text-xl text-taupe mb-2">
-          Dengan memohon rahmat dan ridho Allah SWT,
+        <p class="text-sm text-taupe max-w-md mx-auto mb-3">
+          Geser ke kanan atau ke kiri untuk menelusuri 10 lembaran kenangan indah kami, atau ketuk foto untuk memperbesar.
         </p>
         <h2 data-hero-step="2" class="scroll-reveal reveal-zoom-in font-script text-5xl sm:text-6xl md:text-7xl text-dusty-dark leading-tight mb-2">
           Sukma &amp; Riksi
@@ -1315,7 +1322,7 @@
             id="album-scroll-container"
             class="flex items-center overflow-x-auto no-scrollbar touch-pan-x py-6 sm:py-8 px-5 sm:px-10 select-none cursor-grab active:cursor-grabbing"
           >
-            <!-- ================= SET 1 (20 LEMBAR ALBUM POTRET UTAMA) ================= -->
+            <!-- ================= SET 1 (10 LEMBAR ALBUM POTRET UTAMA) ================= -->
             <div id="album-primary-set" class="flex items-center gap-5 sm:gap-7 pr-5 sm:pr-7 shrink-0">
               <!-- Lembar 01: 001.jpg -->
               <div class="relative pr-2 pb-2 shrink-0">
@@ -1513,7 +1520,7 @@
                   type="button"
                   data-index="9"
                   data-gallery-title="Sukma & Riksi — Lembar X"
-                  data-gallery-caption="Setiap detik berharga menanti hari bahagia."
+                  data-gallery-caption="Semoga Allah menghimpun kami dalam keluarga yang sakinah, mawaddah, warahmah."
                   class="album-frame-btn gallery-item group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1"
                 >
                   <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-blush/50">
@@ -1522,216 +1529,6 @@
                   <div class="pt-2 pb-0.5 flex items-center justify-center gap-2">
                     <span class="h-px w-4 bg-champagne/45"></span>
                     <span class="font-serif italic text-xs text-taupe tracking-wider">Lembar X</span>
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                  </div>
-                </button>
-              </div>
-
-              <!-- Lembar 11: 013.jpg -->
-              <div class="relative pr-2 pb-2 shrink-0">
-                <div aria-hidden="true" class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button
-                  type="button"
-                  data-index="10"
-                  data-gallery-title="Sukma & Riksi — Lembar XI"
-                  data-gallery-caption="Harmoni dua hati dalam satu tujuan mulia."
-                  class="album-frame-btn gallery-item group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1"
-                >
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-slate-soft/60">
-                    <img src="013.jpg" data-photo-file="013.jpg" data-fallback-src="https://placehold.co/600x800/EEF1F5/4E5A67?text=013.jpg" onerror="window.handleSmartPhotoError(this)" alt="Album Prewedding Sukma & Riksi 013" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2">
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                    <span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XI</span>
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                  </div>
-                </button>
-              </div>
-
-              <!-- Lembar 12: 014.jpg -->
-              <div class="relative pr-2 pb-2 mt-4 sm:mt-5 shrink-0">
-                <div aria-hidden="true" class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button
-                  type="button"
-                  data-index="11"
-                  data-gallery-title="Sukma & Riksi — Lembar XII"
-                  data-gallery-caption="Ketulusan cinta yang tumbuh dalam doa dan restu."
-                  class="album-frame-btn gallery-item group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1"
-                >
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-champagne-soft/50">
-                    <img src="014.jpg" data-photo-file="014.jpg" data-fallback-src="https://placehold.co/600x800/F7EFE1/9A7434?text=014.jpg" onerror="window.handleSmartPhotoError(this)" alt="Album Prewedding Sukma & Riksi 014" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2">
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                    <span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XII</span>
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                  </div>
-                </button>
-              </div>
-
-              <!-- Lembar 13: 015.jpg -->
-              <div class="relative pr-2 pb-2 shrink-0">
-                <div aria-hidden="true" class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button
-                  type="button"
-                  data-index="12"
-                  data-gallery-title="Sukma & Riksi — Lembar XIII"
-                  data-gallery-caption="Menyulam kisah indah menuju gerbang pernikahan."
-                  class="album-frame-btn gallery-item group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1"
-                >
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-blush/50">
-                    <img src="015.jpg" data-photo-file="015.jpg" data-fallback-src="https://placehold.co/600x800/F1E1DF/884B57?text=015.jpg" onerror="window.handleSmartPhotoError(this)" alt="Album Prewedding Sukma & Riksi 015" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2">
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                    <span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XIII</span>
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                  </div>
-                </button>
-              </div>
-
-              <!-- Lembar 14: 016.jpg -->
-              <div class="relative pr-2 pb-2 mt-4 sm:mt-5 shrink-0">
-                <div aria-hidden="true" class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button
-                  type="button"
-                  data-index="13"
-                  data-gallery-title="Sukma & Riksi — Lembar XIV"
-                  data-gallery-caption="Kebahagiaan sederhana saat melangkah bersisian."
-                  class="album-frame-btn gallery-item group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1"
-                >
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-slate-soft/60">
-                    <img src="016.jpg" data-photo-file="016.jpg" data-fallback-src="https://placehold.co/600x800/EEF1F5/382F32?text=016.jpg" onerror="window.handleSmartPhotoError(this)" alt="Album Prewedding Sukma & Riksi 016" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2">
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                    <span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XIV</span>
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                  </div>
-                </button>
-              </div>
-
-              <!-- Lembar 15: 017.jpg -->
-              <div class="relative pr-2 pb-2 shrink-0">
-                <div aria-hidden="true" class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button
-                  type="button"
-                  data-index="14"
-                  data-gallery-title="Sukma & Riksi — Lembar XV"
-                  data-gallery-caption="Cahaya syukur atas takdir indah yang mempersatukan."
-                  class="album-frame-btn gallery-item group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1"
-                >
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-champagne-soft/50">
-                    <img src="017.jpg" data-photo-file="017.jpg" data-fallback-src="https://placehold.co/600x800/F7EFE1/382F32?text=017.jpg" onerror="window.handleSmartPhotoError(this)" alt="Album Prewedding Sukma & Riksi 017" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2">
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                    <span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XV</span>
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                  </div>
-                </button>
-              </div>
-
-              <!-- Lembar 16: 018.jpg -->
-              <div class="relative pr-2 pb-2 mt-4 sm:mt-5 shrink-0">
-                <div aria-hidden="true" class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button
-                  type="button"
-                  data-index="15"
-                  data-gallery-title="Sukma & Riksi — Lembar XVI"
-                  data-gallery-caption="Janji setia untuk saling menjaga dalam suka dan duka."
-                  class="album-frame-btn gallery-item group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1"
-                >
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-blush/50">
-                    <img src="018.jpg" data-photo-file="018.jpg" data-fallback-src="https://placehold.co/600x800/F1E1DF/382F32?text=018.jpg" onerror="window.handleSmartPhotoError(this)" alt="Album Prewedding Sukma & Riksi 018" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2">
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                    <span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XVI</span>
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                  </div>
-                </button>
-              </div>
-
-              <!-- Lembar 17: 019.jpg -->
-              <div class="relative pr-2 pb-2 shrink-0">
-                <div aria-hidden="true" class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button
-                  type="button"
-                  data-index="16"
-                  data-gallery-title="Sukma & Riksi — Lembar XVII"
-                  data-gallery-caption="Menatap hari esok dengan keyakinan dan cinta."
-                  class="album-frame-btn gallery-item group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1"
-                >
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-slate-soft/60">
-                    <img src="019.jpg" data-photo-file="019.jpg" data-fallback-src="https://placehold.co/600x800/EEF1F5/4E5A67?text=019.jpg" onerror="window.handleSmartPhotoError(this)" alt="Album Prewedding Sukma & Riksi 019" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2">
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                    <span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XVII</span>
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                  </div>
-                </button>
-              </div>
-
-              <!-- Lembar 18: 020.jpg -->
-              <div class="relative pr-2 pb-2 mt-4 sm:mt-5 shrink-0">
-                <div aria-hidden="true" class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button
-                  type="button"
-                  data-index="17"
-                  data-gallery-title="Sukma & Riksi — Lembar XVIII"
-                  data-gallery-caption="Keindahan momen yang terukir abadi dalam kenangan."
-                  class="album-frame-btn gallery-item group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1"
-                >
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-champagne-soft/50">
-                    <img src="020.jpg" data-photo-file="020.jpg" data-fallback-src="https://placehold.co/600x800/F7EFE1/9A7434?text=020.jpg" onerror="window.handleSmartPhotoError(this)" alt="Album Prewedding Sukma & Riksi 020" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2">
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                    <span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XVIII</span>
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                  </div>
-                </button>
-              </div>
-
-              <!-- Lembar 19: 021.jpg -->
-              <div class="relative pr-2 pb-2 shrink-0">
-                <div aria-hidden="true" class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button
-                  type="button"
-                  data-index="18"
-                  data-gallery-title="Sukma & Riksi — Lembar XIX"
-                  data-gallery-caption="Bersama meniti jalan menuju keluarga penuh berkah."
-                  class="album-frame-btn gallery-item group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1"
-                >
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-blush/50">
-                    <img src="021.jpg" data-photo-file="021.jpg" data-fallback-src="https://placehold.co/600x800/F1E1DF/884B57?text=021.jpg" onerror="window.handleSmartPhotoError(this)" alt="Album Prewedding Sukma & Riksi 021" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2">
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                    <span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XIX</span>
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                  </div>
-                </button>
-              </div>
-
-              <!-- Lembar 20: 022.jpg -->
-              <div class="relative pr-2 pb-2 mt-4 sm:mt-5 shrink-0">
-                <div aria-hidden="true" class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button
-                  type="button"
-                  data-index="19"
-                  data-gallery-title="Sukma & Riksi — Lembar XX"
-                  data-gallery-caption="Semoga Allah menghimpun kami dalam keluarga yang sakinah, mawaddah, warahmah."
-                  class="album-frame-btn gallery-item group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1"
-                >
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-champagne-soft/50">
-                    <img src="022.jpg" data-photo-file="022.jpg" data-fallback-src="https://placehold.co/600x800/F7EFE1/382F32?text=022.jpg" onerror="window.handleSmartPhotoError(this)" alt="Album Prewedding Sukma & Riksi 022" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2">
-                    <span class="h-px w-4 bg-champagne/45"></span>
-                    <span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XX</span>
                     <span class="h-px w-4 bg-champagne/45"></span>
                   </div>
                 </button>
@@ -1849,116 +1646,6 @@
                   <div class="pt-2 pb-0.5 flex items-center justify-center gap-2"><span class="h-px w-4 bg-champagne/45"></span><span class="font-serif italic text-xs text-taupe tracking-wider">Lembar X</span><span class="h-px w-4 bg-champagne/45"></span></div>
                 </button>
               </div>
-
-              <!-- Clone Lembar 11: 013.jpg -->
-              <div class="relative pr-2 pb-2 shrink-0">
-                <div class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button type="button" tabindex="-1" data-index="10" class="album-frame-btn group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1">
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-slate-soft/60">
-                    <img src="013.jpg" data-photo-file="013.jpg" data-fallback-src="https://placehold.co/600x800/EEF1F5/4E5A67?text=013.jpg" onerror="window.handleSmartPhotoError(this)" alt="" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2"><span class="h-px w-4 bg-champagne/45"></span><span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XI</span><span class="h-px w-4 bg-champagne/45"></span></div>
-                </button>
-              </div>
-
-              <!-- Clone Lembar 12: 014.jpg -->
-              <div class="relative pr-2 pb-2 mt-4 sm:mt-5 shrink-0">
-                <div class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button type="button" tabindex="-1" data-index="11" class="album-frame-btn group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1">
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-champagne-soft/50">
-                    <img src="014.jpg" data-photo-file="014.jpg" data-fallback-src="https://placehold.co/600x800/F7EFE1/9A7434?text=014.jpg" onerror="window.handleSmartPhotoError(this)" alt="" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2"><span class="h-px w-4 bg-champagne/45"></span><span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XII</span><span class="h-px w-4 bg-champagne/45"></span></div>
-                </button>
-              </div>
-
-              <!-- Clone Lembar 13: 015.jpg -->
-              <div class="relative pr-2 pb-2 shrink-0">
-                <div class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button type="button" tabindex="-1" data-index="12" class="album-frame-btn group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1">
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-blush/50">
-                    <img src="015.jpg" data-photo-file="015.jpg" data-fallback-src="https://placehold.co/600x800/F1E1DF/884B57?text=015.jpg" onerror="window.handleSmartPhotoError(this)" alt="" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2"><span class="h-px w-4 bg-champagne/45"></span><span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XIII</span><span class="h-px w-4 bg-champagne/45"></span></div>
-                </button>
-              </div>
-
-              <!-- Clone Lembar 14: 016.jpg -->
-              <div class="relative pr-2 pb-2 mt-4 sm:mt-5 shrink-0">
-                <div class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button type="button" tabindex="-1" data-index="13" class="album-frame-btn group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1">
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-slate-soft/60">
-                    <img src="016.jpg" data-photo-file="016.jpg" data-fallback-src="https://placehold.co/600x800/EEF1F5/382F32?text=016.jpg" onerror="window.handleSmartPhotoError(this)" alt="" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2"><span class="h-px w-4 bg-champagne/45"></span><span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XIV</span><span class="h-px w-4 bg-champagne/45"></span></div>
-                </button>
-              </div>
-
-              <!-- Clone Lembar 15: 017.jpg -->
-              <div class="relative pr-2 pb-2 shrink-0">
-                <div class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button type="button" tabindex="-1" data-index="14" class="album-frame-btn group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1">
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-champagne-soft/50">
-                    <img src="017.jpg" data-photo-file="017.jpg" data-fallback-src="https://placehold.co/600x800/F7EFE1/382F32?text=017.jpg" onerror="window.handleSmartPhotoError(this)" alt="" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2"><span class="h-px w-4 bg-champagne/45"></span><span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XV</span><span class="h-px w-4 bg-champagne/45"></span></div>
-                </button>
-              </div>
-
-              <!-- Clone Lembar 16: 018.jpg -->
-              <div class="relative pr-2 pb-2 mt-4 sm:mt-5 shrink-0">
-                <div class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button type="button" tabindex="-1" data-index="15" class="album-frame-btn group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1">
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-blush/50">
-                    <img src="018.jpg" data-photo-file="018.jpg" data-fallback-src="https://placehold.co/600x800/F1E1DF/382F32?text=018.jpg" onerror="window.handleSmartPhotoError(this)" alt="" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2"><span class="h-px w-4 bg-champagne/45"></span><span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XVI</span><span class="h-px w-4 bg-champagne/45"></span></div>
-                </button>
-              </div>
-
-              <!-- Clone Lembar 17: 019.jpg -->
-              <div class="relative pr-2 pb-2 shrink-0">
-                <div class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button type="button" tabindex="-1" data-index="16" class="album-frame-btn group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1">
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-slate-soft/60">
-                    <img src="019.jpg" data-photo-file="019.jpg" data-fallback-src="https://placehold.co/600x800/EEF1F5/4E5A67?text=019.jpg" onerror="window.handleSmartPhotoError(this)" alt="" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2"><span class="h-px w-4 bg-champagne/45"></span><span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XVII</span><span class="h-px w-4 bg-champagne/45"></span></div>
-                </button>
-              </div>
-
-              <!-- Clone Lembar 18: 020.jpg -->
-              <div class="relative pr-2 pb-2 mt-4 sm:mt-5 shrink-0">
-                <div class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button type="button" tabindex="-1" data-index="17" class="album-frame-btn group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1">
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-champagne-soft/50">
-                    <img src="020.jpg" data-photo-file="020.jpg" data-fallback-src="https://placehold.co/600x800/F7EFE1/9A7434?text=020.jpg" onerror="window.handleSmartPhotoError(this)" alt="" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2"><span class="h-px w-4 bg-champagne/45"></span><span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XVIII</span><span class="h-px w-4 bg-champagne/45"></span></div>
-                </button>
-              </div>
-
-              <!-- Clone Lembar 19: 021.jpg -->
-              <div class="relative pr-2 pb-2 shrink-0">
-                <div class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button type="button" tabindex="-1" data-index="18" class="album-frame-btn group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1">
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-blush/50">
-                    <img src="021.jpg" data-photo-file="021.jpg" data-fallback-src="https://placehold.co/600x800/F1E1DF/884B57?text=021.jpg" onerror="window.handleSmartPhotoError(this)" alt="" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2"><span class="h-px w-4 bg-champagne/45"></span><span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XIX</span><span class="h-px w-4 bg-champagne/45"></span></div>
-                </button>
-              </div>
-
-              <!-- Clone Lembar 20: 022.jpg -->
-              <div class="relative pr-2 pb-2 mt-4 sm:mt-5 shrink-0">
-                <div class="pointer-events-none absolute top-2 left-2 right-0 bottom-0 rounded-2xl border-[1.25px] border-champagne/55 bg-champagne-soft/35"></div>
-                <button type="button" tabindex="-1" data-index="19" class="album-frame-btn group relative z-10 w-44 sm:w-52 p-2 bg-ivory offset-photo-card-sm text-center focus:outline-none cursor-pointer transition-transform duration-500 hover:-translate-y-1">
-                  <div class="w-full aspect-[3/4] overflow-hidden rounded-xl bg-champagne-soft/50">
-                    <img src="022.jpg" data-photo-file="022.jpg" data-fallback-src="https://placehold.co/600x800/F7EFE1/382F32?text=022.jpg" onerror="window.handleSmartPhotoError(this)" alt="" draggable="false" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                  <div class="pt-2 pb-0.5 flex items-center justify-center gap-2"><span class="h-px w-4 bg-champagne/45"></span><span class="font-serif italic text-xs text-taupe tracking-wider">Lembar XX</span><span class="h-px w-4 bg-champagne/45"></span></div>
-                </button>
-              </div>
             </div>
           </div>
         </div>
@@ -2002,7 +1689,7 @@
         </button>
       </div>
       <p class="mt-1.5 text-center text-[11px] text-taupe/85 font-medium tracking-wide">
-        Geser kanan / kiri atau ketuk foto untuk tampilan penuh (20 Foto)
+        Geser kanan / kiri atau ketuk foto untuk tampilan penuh (10 Foto)
       </p>
     </section>
 
@@ -2197,7 +1884,7 @@
   <div id="gallery-lightbox" class="animated-modal fixed inset-0 z-[65] hidden bg-cocoa/85 backdrop-blur-sm items-center justify-center p-4">
     <div class="animated-modal-card relative bg-ivory rounded-3xl max-w-md w-full overflow-hidden shadow-2xl border border-champagne/30">
       <span id="lightbox-counter" class="absolute top-3 left-3 z-20 bg-ivory/90 text-cocoa text-xs font-semibold px-3 py-1.5 rounded-full shadow-sm">
-        1 / 20
+        1 / 10
       </span>
 
       <button
@@ -3109,7 +2796,7 @@
         if (e.key === 'Escape') closeAnimatedModal(lightbox);
       });
 
-      // Pemetaan file foto lokal (001.jpg - 022.jpg) untuk pratinjau langsung di perangkat
+      // Pemetaan file foto lokal (001.jpg - 012.jpg) untuk pratinjau langsung di perangkat
       var localPhotoLoader = document.getElementById('local-photo-loader');
       var photoLoaderTriggers = document.querySelectorAll('.trigger-photo-loader');
 
