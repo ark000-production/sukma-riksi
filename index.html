@@ -189,10 +189,10 @@
       scrollbar-width: none;
     }
 
-    /* Animasi Transisi Halaman Utama Saat Sampul Dibuka */
+    /* Animasi Transisi Halaman Utama Saat Sampul Dibuka (Sangat Lembut) */
     .main-stage-hidden {
       opacity: 0;
-      transform: translate3d(0, 28px, 0) scale(0.985);
+      transform: translate3d(0, 14px, 0) scale(0.992);
     }
 
     .main-stage-visible {
@@ -200,61 +200,67 @@
       transform: translate3d(0, 0, 0) scale(1);
     }
 
-    /* Animasi Masuk & Keluar Setiap Bagian dan Komponen (Bidirectional Scroll Reveal) */
+    /* Animasi Masuk & Keluar Setiap Bagian dan Komponen (Silky Soft Reveal) */
     .scroll-reveal {
       opacity: 0;
       transition:
-        opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
-        transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+        opacity 1.15s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 1.15s cubic-bezier(0.16, 1, 0.3, 1);
       will-change: opacity, transform;
     }
 
     .reveal-from-up {
-      transform: translate3d(0, 28px, 0) scale(0.96);
+      transform: translate3d(0, 16px, 0) scale(0.985);
     }
 
     .reveal-from-left {
-      transform: translate3d(-28px, 0, 0) scale(0.96);
+      transform: translate3d(-16px, 0, 0) scale(0.985);
     }
 
     .reveal-from-right {
-      transform: translate3d(28px, 0, 0) scale(0.96);
+      transform: translate3d(16px, 0, 0) scale(0.985);
     }
 
     .reveal-zoom-in {
-      transform: translate3d(0, 24px, 0) scale(0.93);
+      transform: translate3d(0, 14px, 0) scale(0.975);
     }
 
     /* Status Keluar Saat Elemen Meninggalkan Layar ke Atas atau ke Bawah */
     .scroll-reveal.is-exited-top {
       opacity: 0;
-      transform: translate3d(0, -24px, 0) scale(0.96);
+      transform: translate3d(0, -14px, 0) scale(0.985);
+      transition:
+        opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
       transition-delay: 0s !important;
     }
 
     .scroll-reveal.is-exited-bottom {
       opacity: 0;
+      transition:
+        opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
       transition-delay: 0s !important;
     }
 
     .reveal-delay-100 {
-      transition-delay: 0.1s;
+      transition-delay: 0.12s;
     }
 
     .reveal-delay-150 {
-      transition-delay: 0.15s;
+      transition-delay: 0.18s;
     }
 
     .reveal-delay-200 {
-      transition-delay: 0.2s;
+      transition-delay: 0.24s;
     }
 
     .reveal-delay-250 {
-      transition-delay: 0.25s;
+      transition-delay: 0.3s;
     }
 
     .reveal-delay-300 {
-      transition-delay: 0.3s;
+      transition-delay: 0.36s;
     }
 
     /* Status Masuk Saat Elemen Berada di Dalam Layar */
@@ -364,7 +370,7 @@
   <!-- ===================================================================== -->
   <section
     id="opening-cover"
-    class="fixed inset-0 z-50 flex flex-col justify-between bg-gradient-to-b from-[#695257] via-[#7A6368] to-[#36292D] text-ivory transition-all duration-700 ease-out overflow-hidden select-none touch-none"
+    class="fixed inset-0 z-50 flex flex-col justify-between bg-gradient-to-b from-[#695257] via-[#7A6368] to-[#36292D] text-ivory transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] overflow-hidden select-none touch-none cursor-pointer"
   >
     <!-- Foto Latar Sampul Tanpa Bingkai dengan Gerakan Halus -->
     <div aria-hidden="true" class="pointer-events-none absolute inset-0 z-0 overflow-hidden">
@@ -455,71 +461,61 @@
   <!-- ===================================================================== -->
   <!-- KONTEN UTAMA UNDANGAN (MAIN INVITATION CONTENT)                       -->
   <!-- ===================================================================== -->
-  <main id="main-content" class="relative z-20 pb-10 main-stage-hidden transition-all duration-1000 ease-out">
+  <main id="main-content" class="relative z-20 pb-10 main-stage-hidden transition-all duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)]">
 
     <!-- =================================================================== -->
-    <!-- 9. GALERI MOMEN BAHAGIA (10 FOTO ALBUM POTRET BERJALAN & SWIPE)      -->
+    <!-- 2. HALAMAN PERTAMA (HERO PEMBUKA UNDANGAN)                          -->
     <!-- =================================================================== -->
-    <section id="galeri" class="scroll-mt-8 py-8 sm:py-12 overflow-hidden">
-      <div class="scroll-reveal reveal-zoom-in text-center mb-6 px-4 max-w-4xl mx-auto">
-        <p class="text-xs uppercase tracking-[0.25em] text-dusty-dark font-semibold mb-1.5">
-          Captured Moments
-        </p>
-        <h3 class="font-serif text-3xl sm:text-4xl font-bold text-cocoa mb-2">
-          Album Kenangan Kami
-        </h3>
-        <div class="flex items-center justify-center gap-3 mb-2.5">
-          <span class="h-px w-10 bg-champagne/45"></span>
-          <span class="w-1.5 h-1.5 rotate-45 bg-dusty"></span>
-          <span class="h-px w-10 bg-champagne/45"></span>
-        </div>
-        <p class="text-sm text-taupe max-w-md mx-auto mb-3">
-          Geser ke kanan atau ke kiri untuk menelusuri 10 lembaran kenangan indah kami, atau ketuk foto untuk memperbesar.
-        </p>
-        <h2 data-hero-step="2" class="scroll-reveal reveal-zoom-in font-script text-5xl sm:text-6xl md:text-7xl text-dusty-dark leading-tight mb-2">
-          Sukma &amp; Riksi
-        </h2>
-        <div data-hero-step="3" class="scroll-reveal reveal-from-up flex items-center justify-center gap-3 mb-4">
-          <span class="h-px w-8 sm:w-12 bg-champagne/50"></span>
-          <p class="font-serif text-sm sm:text-base font-semibold tracking-[0.18em] uppercase text-champagne">
-            Ahad, 20 Desember 2026
-          </p>
-          <span class="h-px w-8 sm:w-12 bg-champagne/50"></span>
-        </div>
-        <p data-hero-step="4" class="scroll-reveal reveal-from-up font-serif text-base sm:text-lg text-cocoa/85 max-w-lg mx-auto mb-7">
-          Bermaksud menyelenggarakan acara pernikahan putra-putri kami dalam mahligai rumah tangga yang penuh keberkahan.
-        </p>
+    <header id="hero-section" class="scroll-mt-8 pt-12 sm:pt-16 pb-6 px-4 text-center max-w-4xl mx-auto overflow-hidden">
+      <p data-hero-step="1" class="scroll-reveal reveal-from-up text-xs uppercase tracking-[0.28em] text-dusty-dark font-semibold mb-2">
+        Walimatul 'Ursy
+      </p>
 
-        <!-- Potret Utama Hero dengan Bingkai Offset Double-Line Emas Tipis (002.jpg) -->
-        <div data-hero-step="5" class="scroll-reveal reveal-zoom-in relative mx-auto w-60 sm:w-72 aspect-[3/4] mb-9 flex items-center justify-center animate-photo-float">
-          <div aria-hidden="true" class="pointer-events-none absolute -inset-2 rounded-3xl bg-gradient-to-tr from-dusty/25 via-champagne/20 to-slate/15 blur-xl animate-aura-glow"></div>
-          <div aria-hidden="true" class="pointer-events-none absolute inset-0 translate-x-2.5 translate-y-2.5 sm:translate-x-3 sm:translate-y-3 rounded-2xl border-[1.5px] border-champagne/55 bg-champagne-soft/25"></div>
-          <div class="relative z-10 w-full h-full p-1.5 bg-ivory offset-photo-card">
-            <div class="w-full h-full overflow-hidden rounded-xl bg-blush-deep/40">
-              <img
-                src="002.jpg"
-                data-photo-file="002.jpg"
-                data-fallback-src="https://placehold.co/600x800/F1E1DF/382F32?text=Sukma+%26+Riksi"
-                onerror="window.handleSmartPhotoError(this)"
-                alt="Potret Prewedding Sukma & Riksi"
-                class="w-full h-full object-cover object-top"
-              />
-            </div>
+      <h2 data-hero-step="2" class="scroll-reveal reveal-zoom-in font-script text-5xl sm:text-6xl md:text-7xl text-dusty-dark leading-tight mb-2">
+        Sukma &amp; Riksi
+      </h2>
+
+      <div data-hero-step="3" class="scroll-reveal reveal-from-up flex items-center justify-center gap-3 mb-4">
+        <span class="h-px w-8 sm:w-12 bg-champagne/50"></span>
+        <p class="font-serif text-sm sm:text-base font-semibold tracking-[0.18em] uppercase text-champagne">
+          Ahad, 20 Desember 2026
+        </p>
+        <span class="h-px w-8 sm:w-12 bg-champagne/50"></span>
+      </div>
+
+      <p data-hero-step="4" class="scroll-reveal reveal-from-up font-serif text-base sm:text-lg text-cocoa/85 max-w-lg mx-auto mb-7">
+        Bermaksud menyelenggarakan acara pernikahan putra-putri kami dalam mahligai rumah tangga yang penuh keberkahan.
+      </p>
+
+      <!-- Potret Utama Hero dengan Bingkai Offset Double-Line Emas Tipis (002.jpg) -->
+      <div data-hero-step="5" class="scroll-reveal reveal-zoom-in relative mx-auto w-60 sm:w-72 aspect-[3/4] mb-9 flex items-center justify-center animate-photo-float">
+        <div aria-hidden="true" class="pointer-events-none absolute -inset-2 rounded-3xl bg-gradient-to-tr from-dusty/25 via-champagne/20 to-slate/15 blur-xl animate-aura-glow"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0 translate-x-2.5 translate-y-2.5 sm:translate-x-3 sm:translate-y-3 rounded-2xl border-[1.5px] border-champagne/55 bg-champagne-soft/25"></div>
+        <div class="relative z-10 w-full h-full p-1.5 bg-ivory offset-photo-card">
+          <div class="w-full h-full overflow-hidden rounded-xl bg-blush-deep/40">
+            <img
+              src="002.jpg"
+              data-photo-file="002.jpg"
+              data-fallback-src="https://placehold.co/600x800/F1E1DF/382F32?text=Sukma+%26+Riksi"
+              onerror="window.handleSmartPhotoError(this)"
+              alt="Potret Prewedding Sukma & Riksi"
+              class="w-full h-full object-cover object-top"
+            />
           </div>
         </div>
+      </div>
 
-        <!-- Pembatas Bunga Pastel -->
-        <div data-hero-step="6" class="scroll-reveal reveal-from-up flex items-center justify-center gap-3 my-4">
-          <span class="h-px w-16 sm:w-24 bg-gradient-to-r from-transparent to-champagne/60"></span>
-          <svg class="w-7 h-7 text-dusty animate-float-slow" viewBox="0 0 32 32" fill="none">
-            <circle cx="16" cy="16" r="4" fill="#9A7434"/>
-            <circle cx="16" cy="8" r="5" fill="#AD6D79" fill-opacity="0.7"/>
-            <circle cx="16" cy="24" r="5" fill="#AD6D79" fill-opacity="0.7"/>
-            <circle cx="8" cy="16" r="5" fill="#AD6D79" fill-opacity="0.7"/>
-            <circle cx="24" cy="16" r="5" fill="#AD6D79" fill-opacity="0.7"/>
-          </svg>
-          <span class="h-px w-16 sm:w-24 bg-gradient-to-l from-transparent to-champagne/60"></span>
-        </div>
+      <!-- Pembatas Bunga Pastel -->
+      <div data-hero-step="6" class="scroll-reveal reveal-from-up flex items-center justify-center gap-3 my-4">
+        <span class="h-px w-16 sm:w-24 bg-gradient-to-r from-transparent to-champagne/60"></span>
+        <svg class="w-7 h-7 text-dusty animate-float-slow" viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="4" fill="#9A7434"/>
+          <circle cx="16" cy="8" r="5" fill="#AD6D79" fill-opacity="0.7"/>
+          <circle cx="16" cy="24" r="5" fill="#AD6D79" fill-opacity="0.7"/>
+          <circle cx="8" cy="16" r="5" fill="#AD6D79" fill-opacity="0.7"/>
+          <circle cx="24" cy="16" r="5" fill="#AD6D79" fill-opacity="0.7"/>
+        </svg>
+        <span class="h-px w-16 sm:w-24 bg-gradient-to-l from-transparent to-champagne/60"></span>
       </div>
     </header>
 
@@ -1269,7 +1265,7 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- 9. GALERI MOMEN BAHAGIA (20 FOTO ALBUM POTRET BERJALAN & SWIPE)      -->
+    <!-- 9. GALERI MOMEN BAHAGIA (10 FOTO ALBUM POTRET BERJALAN & SWIPE)      -->
     <!-- =================================================================== -->
     <section id="galeri" class="scroll-mt-8 py-8 sm:py-12 overflow-hidden">
       <div class="scroll-reveal reveal-zoom-in text-center mb-6 px-4 max-w-4xl mx-auto">
@@ -1285,7 +1281,7 @@
           <span class="h-px w-10 bg-champagne/45"></span>
         </div>
         <p class="text-sm text-taupe max-w-md mx-auto mb-3">
-          Geser ke kanan atau ke kiri untuk menelusuri 20 lembaran kenangan indah kami, atau ketuk foto untuk memperbesar.
+          Geser ke kanan atau ke kiri untuk menelusuri 10 lembaran kenangan indah kami, atau ketuk foto untuk memperbesar.
         </p>
 
         <div class="local-preview-only inline-flex items-center justify-center">
@@ -1303,7 +1299,7 @@
         </div>
       </div>
 
-      <!-- Album 20 Foto Potret Berjalan + Dapat Digeser Kanan & Kiri secara Interaktif -->
+      <!-- Album Foto Potret Berjalan + Dapat Digeser Kanan & Kiri secara Interaktif -->
       <div class="scroll-reveal reveal-zoom-in relative w-full">
         <div
           id="album-wrapper"
@@ -2316,12 +2312,39 @@
       requestAnimationFrame(stepPageAutoScroll);
 
       // -------------------------------------------------------------------
-      // 5. BUKA SAMPUL UNDANGAN & ANIMASI MUNCUL HALAMAN PERTAMA
+      // 5. BUKA SAMPUL UNDANGAN & LANGSUNG TAMPILKAN HALAMAN PERTAMA
       // -------------------------------------------------------------------
       var openingCover = document.getElementById('opening-cover');
       var scrollSwipeCue = document.getElementById('scroll-swipe-cue');
       var floatingTopControls = document.getElementById('floating-top-controls');
       var mainContent = document.getElementById('main-content');
+
+      function revealInitialViewportElements() {
+        var viewportHeight = window.innerHeight || document.documentElement.clientHeight;
+        var initialItems = [];
+        document.querySelectorAll('.scroll-reveal').forEach(function (el) {
+          var rect = el.getBoundingClientRect();
+          if (rect.top < viewportHeight + 60) {
+            initialItems.push(el);
+          }
+        });
+
+        initialItems.forEach(function (el, idx) {
+          var stepAttr = el.getAttribute('data-hero-step');
+          var stepOrder = stepAttr ? parseInt(stepAttr, 10) - 1 : idx;
+          var softDelay = Math.min(stepOrder * 95, 550);
+
+          el.style.transitionDelay = softDelay + 'ms';
+          el.classList.remove('is-exited-top', 'is-exited-bottom');
+          requestAnimationFrame(function () {
+            el.classList.add('is-visible');
+          });
+
+          setTimeout(function () {
+            el.style.transitionDelay = '';
+          }, softDelay + 1250);
+        });
+      }
 
       function openCover() {
         if (isCoverOpened) return;
@@ -2330,17 +2353,20 @@
         document.body.classList.remove('overflow-hidden');
         window.scrollTo(0, 0);
 
+        // Langsung tampilkan kontainer utama & semua elemen halaman pertama dengan gerakan sangat lembut
+        if (mainContent) {
+          mainContent.classList.remove('main-stage-hidden');
+          mainContent.classList.add('main-stage-visible');
+        }
+
+        revealInitialViewportElements();
+
         if (openingCover) {
           openingCover.style.transform = '';
           openingCover.classList.add('-translate-y-full', 'opacity-0', 'pointer-events-none');
           setTimeout(function () {
             openingCover.classList.add('hidden');
-          }, 760);
-        }
-
-        if (mainContent) {
-          mainContent.classList.remove('main-stage-hidden');
-          mainContent.classList.add('main-stage-visible');
+          }, 720);
         }
 
         if (floatingTopControls) {
@@ -2348,18 +2374,28 @@
           floatingTopControls.classList.add('opacity-100', 'translate-y-0');
         }
 
-        triggerInitialHeroAnimations();
-        startPageAutoScroll(2400);
+        startPageAutoScroll(2200);
         playSingleMusic(true);
       }
 
       if (scrollSwipeCue) {
-        scrollSwipeCue.addEventListener('click', openCover);
+        scrollSwipeCue.addEventListener('click', function (e) {
+          e.stopPropagation();
+          openCover();
+        });
       }
 
       if (openingCover) {
         var coverTouchStartY = 0;
         var isDraggingCover = false;
+        var hasMovedCover = false;
+
+        // Ketuk di mana saja pada layar sampul juga langsung membuka undangan
+        openingCover.addEventListener('click', function () {
+          if (!hasMovedCover) {
+            openCover();
+          }
+        });
 
         openingCover.addEventListener(
           'touchstart',
@@ -2367,6 +2403,7 @@
             if (e.touches && e.touches.length > 0) {
               coverTouchStartY = e.touches[0].clientY;
               isDraggingCover = true;
+              hasMovedCover = false;
               openingCover.style.transition = 'none';
             }
           },
@@ -2378,8 +2415,11 @@
           function (e) {
             if (!isDraggingCover || isCoverOpened || !e.touches || e.touches.length === 0) return;
             var deltaY = coverTouchStartY - e.touches[0].clientY;
+            if (Math.abs(deltaY) > 6) {
+              hasMovedCover = true;
+            }
             if (deltaY > 0) {
-              var clampedDrag = Math.min(180, deltaY);
+              var clampedDrag = Math.min(200, deltaY);
               openingCover.style.transform = 'translateY(-' + clampedDrag + 'px)';
             }
           },
@@ -2393,7 +2433,8 @@
             openingCover.style.transition = '';
             if (e.changedTouches && e.changedTouches.length > 0) {
               var deltaY = coverTouchStartY - e.changedTouches[0].clientY;
-              if (deltaY > 28) {
+              // Geser sedikit ke atas (>18px) atau ketukan ringan langsung membuka halaman pertama
+              if (deltaY > 18 || !hasMovedCover) {
                 openCover();
               } else if (!isCoverOpened) {
                 openingCover.style.transform = '';
@@ -2406,7 +2447,7 @@
         openingCover.addEventListener(
           'wheel',
           function (e) {
-            if (e.deltaY > 12) {
+            if (e.deltaY > 8) {
               openCover();
             }
           },
@@ -3196,32 +3237,9 @@
       }
 
       // -------------------------------------------------------------------
-      // 9. ANIMASI MASUK BERTAHAP HALAMAN PERTAMA & BIDIRECTIONAL REVEAL
+      // 9. ANIMASI MASUK SAAT GULIR HALAMAN (BIDIRECTIONAL SCROLL REVEAL)
       // -------------------------------------------------------------------
       var revealElements = document.querySelectorAll('.scroll-reveal');
-
-      function triggerInitialHeroAnimations() {
-        var heroSection = document.getElementById('hero-section');
-        if (!heroSection) return;
-
-        var heroSteps = Array.from(heroSection.querySelectorAll('[data-hero-step]'));
-        heroSteps.forEach(function (el, idx) {
-          var stepNum = parseInt(el.getAttribute('data-hero-step') || String(idx), 10);
-          var delayMs = 200 + stepNum * 150;
-          el.style.transitionDelay = delayMs + 'ms';
-          el.classList.remove('is-exited-top', 'is-exited-bottom', 'is-visible');
-
-          requestAnimationFrame(function () {
-            requestAnimationFrame(function () {
-              el.classList.add('is-visible');
-            });
-          });
-
-          setTimeout(function () {
-            el.style.transitionDelay = '';
-          }, delayMs + 950);
-        });
-      }
 
       if ('IntersectionObserver' in window && revealElements.length > 0) {
         var revealObserver = new IntersectionObserver(
@@ -3245,8 +3263,8 @@
             });
           },
           {
-            threshold: 0.08,
-            rootMargin: '-15px 0px -15px 0px'
+            threshold: 0.06,
+            rootMargin: '0px 0px -10px 0px'
           }
         );
 
